@@ -1,0 +1,6 @@
+{
+  "name": "little-plans-browser-checks",
+  "private": true,
+  "scripts": {"test:browser": "node tests/browser.cjs"},
+  "devDependencies": {"playwright": "1.65.1"}
+}
